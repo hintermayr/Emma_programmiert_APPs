@@ -16,3 +16,9 @@ local.properties
 
 # Buch und Buchquellen werden nicht veroeffentlicht
 /buch/
+
+# Store-Materialien & Signatur (nicht oeffentlich)
+/store/
+*.jks
+*.keystore
+keystore.properties
