@@ -3,13 +3,13 @@ plugins {
 }
 
 android {
-    namespace = "com.mammut.tetris"
+    namespace = "com.mammut.emmablocks"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.mammut.tetris"
+        applicationId = "com.mammut.emmablocks"
         minSdk = 30
         targetSdk = 36
         versionCode = 1

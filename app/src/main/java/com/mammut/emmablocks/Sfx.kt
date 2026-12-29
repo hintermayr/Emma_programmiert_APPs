@@ -1,4 +1,4 @@
-package com.mammut.tetris
+package com.mammut.emmablocks
 
 import android.media.AudioAttributes
 import android.media.AudioFormat
